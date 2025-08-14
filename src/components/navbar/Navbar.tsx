@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import Button from "./button/Button";
+import Button from "../button/Button";
 import { Menu, X } from "lucide-react"; 
 
 function Navbar() {
@@ -10,7 +10,7 @@ function Navbar() {
     <nav className="w-full bg-white">
       <div className="flex justify-between items-center max-w-7xl mx-auto">
        
-        <h1 className="text-2xl font-bold">Etech</h1>
+        <h1 className="text-2xl font-bold cursor-pointer">Etech</h1>
 
         <ul className="hidden md:flex items-center text-lg gap-8 font-thin">
           <li className="cursor-pointer hover:text-blue-600">Home</li>
@@ -65,4 +65,3 @@ function Navbar() {
 }
 
 export default Navbar;
-
